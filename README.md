@@ -15,12 +15,24 @@ Build a web application that can:
 - **Categorize and track** user sentiment and feature requests
 - **Provide insights** into what users love and what needs improvement
 
-### 📊 Data Sources Available
+### 📊 Data Sources
 
-1. **Sample CSV Data** - Survey feedback about VS Code AI features
-2. **Hacker News Discussions** - Threads discussing VS Code and AI integration
-3. **GitHub Issues** - VS Code repository issues related to AI and user feedback
-4. **Additional Sources** - Feel free to incorporate other relevant data sources
+#### Included Sample Dataset
+
+- [`vscode_ai_feedback.csv`](./vscode_ai_feedback.csv) – Survey feedback about VS Code AI features (included in this repo). You can start by:
+  - Parsing it into a data model (e.g., sentiments, themes, feature requests)
+  - Deriving categories (e.g., usability, performance, accuracy, UI, trust)
+  - Surfacing top recurring themes / pain points / praise
+
+#### Optional Additional Sources (Integrate If You Have Time)
+
+These are NOT required, but you may extend the app to ingest them for richer insights:
+
+- **Hacker News Discussions** – Threads discussing VS Code + AI integration (e.g., via HN API or manual export)
+- **GitHub Issues** – AI-related issues or feature requests from the [VS Code repo](https://github.com/microsoft/vscode/issues)
+- **Other Sources** – Blog posts, social media sentiment, changelogs, release notes, user studies, etc.
+
+Feel free to design an ingestion pipeline so that additional sources can be plugged in later (e.g., abstraction over a common FeedbackItem interface or source tags for filtering).
 
 ### 🛠️ Technology Stack
 
