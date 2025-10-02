@@ -8,24 +8,16 @@ This repository includes a devcontainer configuration optimized for Next.js web 
 
 - **Node.js 20** with TypeScript support
 - **pnpm** for fast package management
-- **Git** with GitHub CLI
+- **Git** (core)
 
 ### VS Code Extensions
 
 - **GitHub Copilot** & **Copilot Chat** - AI pair programming
-- **Claude Dev** - Anthropic's AI coding assistant
 - **Next.js/React Tools** - Enhanced development experience
 - **ESLint & Prettier** - Code formatting and linting
-- **Tailwind CSS** - Utility-first CSS framework support
+- **Tailwind CSS IntelliSense** - Utility-first CSS framework support
 - **Auto Rename Tag** - Automatically rename paired HTML/JSX tags
 - **Path Intellisense** - Autocomplete for file paths
-
-### CLI Tools
-
-- **Claude Code CLI** (`@anthropic-ai/claude-code`) - Anthropic's CLI tool
-- **Gemini CLI** (`@google/gemini-cli`) - Google's AI CLI tool
-- **Codex CLI** (`@openai/codex`) - OpenAI's coding assistant CLI
-- **GitHub CLI** with Copilot extensions
 
 ### Development Tools
 
@@ -61,32 +53,7 @@ The following ports are automatically forwarded:
 
 ## Authentication Setup
 
-After the container starts, you may need to authenticate with the AI services:
-
-### GitHub Copilot
-
-Copilot should work automatically if you're signed into GitHub in VS Code.
-
-### Claude CLI
-
-```bash
-# Authentication may vary - check @anthropic-ai/claude-code documentation
-anthropic auth login
-```
-
-### Gemini CLI
-
-```bash
-# Start Gemini CLI and follow OAuth flow
-gemini
-```
-
-### Codex CLI
-
-```bash
-# Check @openai/codex documentation for authentication
-codex auth login
-```
+GitHub Copilot should work automatically if you're signed into GitHub in VS Code.
 
 ## Creating a New Next.js Project
 
@@ -126,11 +93,16 @@ pnpm dev
 
 ### CLI tools not working
 
-- Check if they were installed correctly: `which claude`, `which gemini`, etc.
-- Re-run the setup script: `bash .devcontainer/setup.sh`
+- Ensure the setup script completed: `bash .devcontainer/setup.sh`
+
+### Using SSH keys
+
+- By default, the container relies on the forwarded SSH agent from VS Code/Codespaces.
+- If you need to mount local SSH keys, create a `.devcontainer/devcontainer.local.json` with a `mounts` entry tailored to your host platform (for example, `${localEnv:USERPROFILE}` on Windows).
 
 ## Performance Tips
 
 - Use `pnpm` instead of `npm` for faster package installation
-- The container includes volume mounts for Git configuration and SSH keys
-- Consider using the GitHub CLI for repository operations
+- Configure additional mounts in `.devcontainer/devcontainer.local.json` if you need direct access to host files
+- Use regular git commands for repository operations
+

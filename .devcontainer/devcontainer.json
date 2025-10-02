@@ -12,11 +12,15 @@
         "GitHub.copilot",
         "GitHub.copilot-chat",
 
-        // Claude extension (Note: actual extension name may vary)
-        "anthropic.claude-code",
-
         // Next.js and React development
         "esbenp.prettier-vscode",
+
+        // Tailwind CSS support
+        "bradlc.vscode-tailwindcss",
+
+        // Helpful HTML/JSX utilities
+        "formulahendry.auto-rename-tag",
+        "christian-kohler.path-intellisense",
 
         // Additional helpful extensions for web development
         "ms-playwright.playwright"
@@ -46,9 +50,6 @@
     },
     "ghcr.io/devcontainers/features/git:1": {
       "version": "latest"
-    },
-    "ghcr.io/devcontainers/features/github-cli:1": {
-      "version": "latest"
     }
   },
 
@@ -56,13 +57,7 @@
   "forwardPorts": [3000, 3001, 8080],
 
   // Use 'postCreateCommand' to run commands after the container is created
-  "postCreateCommand": "bash .devcontainer/setup.sh",
-
-  // Configure tool-specific properties
-  "mounts": [
-    "source=${localEnv:HOME}/.gitconfig,target=/home/node/.gitconfig,type=bind,consistency=cached",
-    "source=${localEnv:HOME}/.ssh,target=/home/node/.ssh,type=bind,consistency=cached"
-  ],
+  "postCreateCommand": "bash -lc \"tr -d '\\\\r' < .devcontainer/setup.sh | bash\"",
 
   // Set the default user
   "remoteUser": "node",
