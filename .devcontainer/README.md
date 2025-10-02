@@ -8,24 +8,16 @@ This repository includes a devcontainer configuration optimized for Next.js web 
 
 - **Node.js 20** with TypeScript support
 - **pnpm** for fast package management
-- **Git** with GitHub CLI
+- **Git** (core)
 
 ### VS Code Extensions
 
 - **GitHub Copilot** & **Copilot Chat** - AI pair programming
-- **Claude Code** (`anthropic.claude-code`) - Anthropic's AI coding assistant
 - **Next.js/React Tools** - Enhanced development experience
 - **ESLint & Prettier** - Code formatting and linting
 - **Tailwind CSS IntelliSense** - Utility-first CSS framework support
 - **Auto Rename Tag** - Automatically rename paired HTML/JSX tags
 - **Path Intellisense** - Autocomplete for file paths
-
-### CLI Tools
-
-- **Claude Code CLI** (`@anthropic-ai/claude-code`) - Anthropic's CLI tool
-- **Gemini CLI** (`@google/gemini-cli`) - Google's AI CLI tool *(installed when published)*
-- **Codex CLI** (`@openai/codex`) - OpenAI's coding assistant CLI *(installed when published)*
-- **GitHub CLI** with Copilot extensions
 
 ### Development Tools
 
@@ -61,32 +53,7 @@ The following ports are automatically forwarded:
 
 ## Authentication Setup
 
-After the container starts, you may need to authenticate with the AI services:
-
-### GitHub Copilot
-
-Copilot should work automatically if you're signed into GitHub in VS Code.
-
-### Claude CLI
-
-```bash
-# Authentication may vary - check @anthropic-ai/claude-code documentation
-anthropic auth login
-```
-
-### Gemini CLI
-
-```bash
-# Start Gemini CLI and follow OAuth flow
-gemini
-```
-
-### Codex CLI
-
-```bash
-# Check @openai/codex documentation for authentication
-codex auth login
-```
+GitHub Copilot should work automatically if you're signed into GitHub in VS Code.
 
 ## Creating a New Next.js Project
 
@@ -126,8 +93,7 @@ pnpm dev
 
 ### CLI tools not working
 
-- Check if they were installed correctly: `which claude`, `which gemini`, etc.
-- Re-run the setup script: `bash .devcontainer/setup.sh`
+- Ensure the setup script completed: `bash .devcontainer/setup.sh`
 
 ### Using SSH keys
 
@@ -138,4 +104,5 @@ pnpm dev
 
 - Use `pnpm` instead of `npm` for faster package installation
 - Configure additional mounts in `.devcontainer/devcontainer.local.json` if you need direct access to host files
-- Consider using the GitHub CLI for repository operations
+- Use regular git commands for repository operations
+

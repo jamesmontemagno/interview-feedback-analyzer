@@ -85,9 +85,6 @@ The devcontainer comes pre-configured with:
 **🤖 AI Coding Assistants:**
 
 - GitHub Copilot & Copilot Chat
-- Claude Code CLI (`@anthropic-ai/claude-code`)
-- Gemini CLI (`@google/gemini-cli`)
-- Codex CLI (`@openai/codex`)
 
 **⚙️ Development Tools:**
 
