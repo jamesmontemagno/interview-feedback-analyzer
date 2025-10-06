@@ -104,7 +104,8 @@ The devcontainer comes pre-configured with:
 - Next.js CLI and development tools
 - ESLint, Prettier for code quality
 - Tailwind CSS for styling
-- pnpm for fast package management
+- npm-based tooling for dependencies
+- Lightweight base dev container image for faster startup
 
 **🔌 VS Code Extensions:**
 

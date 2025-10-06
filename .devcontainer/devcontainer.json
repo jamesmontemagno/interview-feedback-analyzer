@@ -1,8 +1,6 @@
 {
   "name": "Next.js Development Environment",
-  "build": {
-    "dockerfile": "Dockerfile"
-  },
+  "image": "mcr.microsoft.com/devcontainers/base:bookworm",
 
   // Configure tool-specific properties
   "customizations": {
@@ -57,10 +55,10 @@
   "forwardPorts": [3000, 3001, 8080],
 
   // Use 'postCreateCommand' to run commands after the container is created
-  "postCreateCommand": "bash -lc \"tr -d '\\\\r' < .devcontainer/setup.sh | bash\"",
+  "postCreateCommand": "bash .devcontainer/setup.sh",
 
   // Set the default user
-  "remoteUser": "node",
+  "remoteUser": "vscode",
 
   // Keep container running
   "shutdownAction": "stopContainer"

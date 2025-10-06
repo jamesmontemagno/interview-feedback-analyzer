@@ -6,8 +6,8 @@ This repository includes a devcontainer configuration optimized for Next.js web 
 
 ### Base Environment
 
-- **Node.js 20** with TypeScript support
-- **pnpm** for fast package management
+- **Node.js 20** with TypeScript support (installed via devcontainer feature)
+- **npm** for package management
 - **Git** (core)
 
 ### VS Code Extensions
@@ -21,10 +21,7 @@ This repository includes a devcontainer configuration optimized for Next.js web 
 
 ### Development Tools
 
-- **ESLint** with Next.js plugin
-- **Prettier** for code formatting
-- **TypeScript** compiler
-- **Create Next App** CLI
+- **Next.js**, **ESLint**, **Prettier**, and **TypeScript** provided through workspace dependencies
 
 ## Getting Started
 
@@ -68,8 +65,7 @@ cd my-app
 
 # Start development server
 npm run dev
-# or
-pnpm dev
+# or use your preferred package manager
 ```
 
 ## Customization
@@ -102,7 +98,6 @@ pnpm dev
 
 ## Performance Tips
 
-- Use `pnpm` instead of `npm` for faster package installation
+- Use `npm ci` for reproducible installs when a `package-lock.json` is present
 - Configure additional mounts in `.devcontainer/devcontainer.local.json` if you need direct access to host files
 - Use regular git commands for repository operations
-
