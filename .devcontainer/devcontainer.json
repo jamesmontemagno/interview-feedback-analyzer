@@ -1,5 +1,5 @@
 {
-  "name": "Next.js Development Environment",
+  "name": "Next.js 16 / Node 22 Development Environment",
   "build": {
     "dockerfile": "Dockerfile"
   },
@@ -46,7 +46,7 @@
   "features": {
     "ghcr.io/devcontainers/features/node:1": {
       "nodeGypDependencies": true,
-      "version": "20"
+      "version": "22"
     },
     "ghcr.io/devcontainers/features/git:1": {
       "version": "latest"

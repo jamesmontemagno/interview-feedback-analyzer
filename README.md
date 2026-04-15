@@ -47,6 +47,25 @@ You have full freedom to choose your tech stack, but we've provided a **Next.js 
 - **Frontend**: Next.js, React, TypeScript
 - **Styling**: Tailwind CSS
 
+### Included Starter App
+
+This repo already includes a starter web app in **`feedback-tracker/`** built with:
+
+- **Next.js 16**
+- **React 19**
+- **TypeScript**
+- **Tailwind CSS 4**
+
+To run it locally after setup:
+
+```bash
+cd interview-feedback-analyzer/feedback-tracker
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
 ## 🚀 Quick Setup Instructions
 
 **📝 IMPORTANT NOTE:** Please complete the environment setup before your interview, but **do not start coding yet**. The coding portion will be done during the interview session.
@@ -63,8 +82,8 @@ You have full freedom to choose your tech stack, but we've provided a **Next.js 
 3. **Wait for setup** (first-time setup takes 5-10 minutes)
 4. **Verify installation**:
    ```bash
-   node --version  # Should show v20.x
-   npm --version   # Should show npm version
+   node --version  # Should show v22.x or newer
+   npm --version   # Should show the bundled npm version
    ```
 
 ### 🖥️ Option 2: Local Development with VS Code
@@ -100,11 +119,11 @@ The devcontainer comes pre-configured with:
 
 **⚙️ Development Tools:**
 
-- Node.js 20 with TypeScript
-- Next.js CLI and development tools
-- ESLint, Prettier for code quality
-- Tailwind CSS for styling
-- pnpm for fast package management
+- Node.js 22 LTS with TypeScript
+- Next.js 16 and React 19 development tooling
+- ESLint and Prettier for code quality
+- Tailwind CSS 4 for styling
+- npm as the default package manager for this repo, with pnpm also available
 
 **🔌 VS Code Extensions:**
 

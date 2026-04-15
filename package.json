@@ -1,0 +1,11 @@
+{
+  "name": "interview-feedback-analyzer",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm --prefix feedback-tracker install",
+    "dev": "npm --prefix feedback-tracker run dev",
+    "build": "npm --prefix feedback-tracker run build",
+    "start": "npm --prefix feedback-tracker run start",
+    "lint": "npm --prefix feedback-tracker run lint"
+  }
+}

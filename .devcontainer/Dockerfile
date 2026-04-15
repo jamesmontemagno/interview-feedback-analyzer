@@ -1,5 +1,5 @@
-# Use the official Microsoft devcontainer image as base
-FROM mcr.microsoft.com/devcontainers/typescript-node:1-20-bullseye
+# Use the official Microsoft devcontainer image with Node 22 LTS
+FROM mcr.microsoft.com/devcontainers/typescript-node:1-22-bullseye
 
 # Install additional system packages
 RUN apt-get update && apt-get install -y \
