@@ -72,4 +72,3 @@ The following ports are forwarded automatically:
 - Rebuild the container if tool versions look stale
 - Confirm the setup script completed successfully
 - Verify that Node and npm are available with `node --version` and `npm --version`
-

@@ -89,7 +89,6 @@ Then open http://localhost:3000.
 ### 🖥️ Option 2: Local Development with VS Code
 
 1. **Prerequisites**:
-
    - Install [VS Code](https://code.visualstudio.com/)
    - Install [Docker Desktop](https://www.docker.com/products/docker-desktop/)
    - Install [Dev Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
